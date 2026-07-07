@@ -1,0 +1,14 @@
+.vs/
+x64/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.ipch
+*.suo
+*.db
